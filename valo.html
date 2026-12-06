@@ -1,0 +1,1945 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل حزم VALORANT المستبعدة من النايت ماركت — صور وألوان وفيديو</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                        valorant: ['Rajdhani', 'sans-serif'],
+                    },
+                    colors: {
+                        valBg: '#0f1923',
+                        valCard: '#182430',
+                        valCardHover: '#1f2e3d',
+                        valRed: '#ff4655',
+                        valRedDark: '#d93846',
+                        valExclusive: '#f5a623',
+                        valUltra: '#00e5ff',
+                        valPremium: '#d1548d',
+                        valLimited: '#f5c542',
+                        valBorder: '#283848'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* تأثيرات التحميل والتمرير */
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        .skeleton-shimmer {
+            background: linear-gradient(90deg, #182430 25%, #243547 50%, #182430 75%);
+            background-size: 200% 100%;
+            animation: shimmer 1.6s infinite linear;
+        }
+        /* شريط تمرير مخصص أنيق */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0b131b;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2b3e50;
+            border-radius: 999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #ff4655;
+        }
+        .weapon-render-bg {
+            background-image: radial-gradient(circle at center, rgba(255, 70, 85, 0.14) 0%, rgba(15, 25, 35, 0.96) 75%);
+        }
+    </style>
+</head>
+<body class="bg-valBg text-gray-100 min-h-screen flex flex-col selection:bg-valRed selection:text-white">
+
+    <!-- الشريط العلوي -->
+    <header class="border-b border-valBorder bg-[#0b131b]/95 backdrop-blur-md sticky top-0 z-30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-col sm:flex-row items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-xl bg-valRed/15 border border-valRed/40 flex items-center justify-center shrink-0 shadow-lg shadow-valRed/10">
+                    <svg class="w-6 h-6 text-valRed" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M2 4.5l7.5 15h3.8L5.8 4.5H2zm12.7 0l-3.6 7.2 1.9 3.8L22 4.5h-7.3z"/>
+                    </svg>
+                </div>
+                <div>
+                    <h1 class="text-lg sm:text-2xl font-black tracking-wide text-white flex items-center gap-2 flex-wrap">
+                        <span>الدليل الشامل لسكنات <span class="text-valRed">VALORANT</span> المستبعدة من النايت ماركت</span>
+                        <span id="apiStatusBadge" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-400 border border-amber-500/30">
+                            جاري جلب الصور الرسمية...
+                        </span>
+                    </h1>
+                    <p class="text-xs text-gray-400">
+                        مُحدّث حتى 2026 — بالصور الرسمية عالية الدقة، الألوان (Chromas)، وفيديوهات اللعب المباشرة
+                    </p>
+                </div>
+            </div>
+
+            <!-- إحصائيات سريعة -->
+            <div class="flex items-center gap-3 bg-valCard px-4 py-2 rounded-xl border border-valBorder text-xs sm:text-sm shrink-0">
+                <div class="flex items-center gap-1.5">
+                    <span class="w-2.5 h-2.5 rounded-full bg-valRed inline-block"></span>
+                    <span class="text-gray-400">المعروض:</span>
+                    <span id="displayedCount" class="font-extrabold text-white">55</span>
+                </div>
+                <span class="text-valBorder">|</span>
+                <div class="flex items-center gap-1.5">
+                    <svg class="w-4 h-4 text-valRed" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/>
+                    </svg>
+                    <span class="text-gray-400">المفضلة:</span>
+                    <span id="wishlistCount" class="font-extrabold text-white">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+
+        <!-- بانر قواعد الاستبعاد القابل للطي -->
+        <section class="mb-6 rounded-2xl bg-gradient-to-l from-valCard via-[#15212d] to-[#101a24] border border-valBorder shadow-lg relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-1.5 h-full bg-valRed"></div>
+            <div class="p-4 sm:p-5">
+                <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
+                    <div class="space-y-1">
+                        <div class="flex items-center gap-2 flex-wrap">
+                            <span class="px-2.5 py-0.5 rounded-md bg-valRed/20 text-valRed text-xs font-extrabold">قواعد السوق الليلي (Night Market)</span>
+                            <h2 class="text-sm sm:text-base text-white font-bold">لماذا لا تظهر هذه الـ 55 حزمة وسكينة في النايت ماركت؟</h2>
+                        </div>
+                        <p class="text-xs text-gray-400">
+                            اضغط على أي بطاقة لاستعراض جميع أسلحتها وتجربة <span class="text-valUltra font-bold">الألوان (Chromas)</span> ومشاهدة <span class="text-valExclusive font-bold">فيديو اللعب</span> من داخل اللعبة.
+                        </p>
+                    </div>
+                    <button id="toggleRulesBtn" class="px-4 py-2 rounded-xl bg-[#223242] hover:bg-[#2d4156] text-xs font-bold text-white border border-valBorder flex items-center gap-2 shrink-0 transition-colors">
+                        <span id="toggleRulesText">عرض تفاصيل القوانين</span>
+                        <svg id="toggleRulesIcon" class="w-4 h-4 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- تفاصيل القوانين القابلة للفتح والإغلاق -->
+                <div id="rulesDetailsPanel" class="hidden mt-4 pt-4 border-t border-valBorder/80 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+                    <div class="p-3 rounded-xl bg-[#0f1923]/90 border border-valBorder/70 space-y-1">
+                        <div class="font-extrabold text-valUltra flex items-center gap-1.5">
+                            <span class="w-2 h-2 rotate-45 bg-valUltra"></span>
+                            <span>سقف أسعار الأسلحة (1,775 VP)</span>
+                        </div>
+                        <p class="text-gray-400 leading-relaxed">يقتصر النايت ماركت على أسلحة فئات Select و Deluxe و Premium فقط. أي سلاح من فئة Exclusive (2,175+ VP) أو Ultra (2,475+ VP) مستبعد تلقائياً.</p>
+                    </div>
+                    <div class="p-3 rounded-xl bg-[#0f1923]/90 border border-valBorder/70 space-y-1">
+                        <div class="font-extrabold text-valPremium flex items-center gap-1.5">
+                            <span class="w-2 h-2 rotate-45 bg-valPremium"></span>
+                            <span>سقف أسعار السكاكين (3,550 VP)</span>
+                        </div>
+                        <p class="text-gray-400 leading-relaxed">حتى في حزم Premium، إذا تخطى سعر السكينة 3,550 VP (مثل 4,350 أو 5,350 VP) تُستبعد السكينة وحدها بينما تظهر أسلحة الحزمة بشكل طبيعي.</p>
+                    </div>
+                    <div class="p-3 rounded-xl bg-[#0f1923]/90 border border-valBorder/70 space-y-1">
+                        <div class="font-extrabold text-valExclusive flex items-center gap-1.5">
+                            <span class="w-2 h-2 rotate-45 bg-valExclusive"></span>
+                            <span>قاعدة مرور 2 Acts</span>
+                        </div>
+                        <p class="text-gray-400 leading-relaxed">أي حزمة جديدة — حتى لو كانت من فئة مقبولة — يجب أن يمر على إصدارها موسمان (2 Acts) كاملان قبل أن تدخل سحب النايت ماركت.</p>
+                    </div>
+                    <div class="p-3 rounded-xl bg-[#0f1923]/90 border border-valBorder/70 space-y-1">
+                        <div class="font-extrabold text-valLimited flex items-center gap-1.5">
+                            <span class="w-2 h-2 rotate-45 bg-valLimited"></span>
+                            <span>الحزم المحدودة والباتل باس</span>
+                        </div>
+                        <p class="text-gray-400 leading-relaxed">سكنات Champions و Arcane و VCT LOCK//IN وسكنات Battle Pass وعقود الشخصيات لا تعود للمتجر اليومي أو النايت ماركت نهائياً.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- أدوات التصفية والبحث -->
+        <section class="mb-6 space-y-3">
+            <div class="flex flex-col xl:flex-row items-stretch xl:items-center justify-between gap-3">
+                <!-- أزرار الفلترة حسب الفئة -->
+                <div class="flex flex-wrap items-center gap-2">
+                    <button data-filter="all" class="filter-btn active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all bg-valRed text-white shadow-md shadow-valRed/25">
+                        الكل (55)
+                    </button>
+                    <button data-filter="Ultra" class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all bg-valCard text-gray-300 hover:bg-valCardHover border border-valBorder flex items-center gap-1.5">
+                        <span class="w-2 h-2 rotate-45 bg-valUltra"></span>
+                        <span>Ultra (6)</span>
+                    </button>
+                    <button data-filter="Exclusive" class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all bg-valCard text-gray-300 hover:bg-valCardHover border border-valBorder flex items-center gap-1.5">
+                        <span class="w-2 h-2 rotate-45 bg-valExclusive"></span>
+                        <span>Exclusive (31)</span>
+                    </button>
+                    <button data-filter="PremiumMelee" class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all bg-valCard text-gray-300 hover:bg-valCardHover border border-valBorder flex items-center gap-1.5">
+                        <span class="w-2 h-2 rotate-45 bg-valPremium"></span>
+                        <span>سكاكين Premium (10)</span>
+                    </button>
+                    <button data-filter="Limited" class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all bg-valCard text-gray-300 hover:bg-valCardHover border border-valBorder flex items-center gap-1.5">
+                        <span class="w-2 h-2 rotate-45 bg-valLimited"></span>
+                        <span>Limited (8)</span>
+                    </button>
+                    <button data-filter="new2025" class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all bg-valCard text-emerald-300 hover:bg-valCardHover border border-emerald-500/30 flex items-center gap-1.5">
+                        <span>✨ جديد 2025–2026 (17)</span>
+                    </button>
+                    <button data-filter="wishlist" class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all bg-valCard text-gray-300 hover:bg-valCardHover border border-valBorder flex items-center gap-1.5">
+                        <svg class="w-4 h-4 text-valRed" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/>
+                        </svg>
+                        <span>المفضلة</span>
+                    </button>
+                </div>
+
+                <!-- مربع البحث -->
+                <div class="relative w-full xl:w-80">
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="ابحث بالاسم أو السلاح (Kuronami, Karambit, 2026)..."
+                        class="w-full bg-valCard border border-valBorder focus:border-valRed focus:ring-2 focus:ring-valRed/20 rounded-xl py-2.5 pr-10 pl-9 text-xs sm:text-sm text-white placeholder-gray-400 outline-none transition-all"
+                    >
+                    <svg class="w-4 h-4 text-gray-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                    </svg>
+                    <button id="clearSearchBtn" class="hidden absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-white" title="مسح البحث">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- فلتر سريع حسب نوع السلاح -->
+            <div class="flex items-center gap-2 overflow-x-auto pb-1">
+                <span class="text-xs text-gray-400 shrink-0 ml-1">تصفية بالسلاح:</span>
+                <button data-weapon="all" class="weapon-btn active px-3 py-1.5 rounded-lg text-xs font-bold bg-[#283848] text-white border border-gray-500/50 shrink-0">الكل</button>
+                <button data-weapon="Vandal" class="weapon-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-valCard text-gray-400 hover:text-white border border-valBorder shrink-0" dir="ltr">Vandal</button>
+                <button data-weapon="Phantom" class="weapon-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-valCard text-gray-400 hover:text-white border border-valBorder shrink-0" dir="ltr">Phantom</button>
+                <button data-weapon="Operator" class="weapon-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-valCard text-gray-400 hover:text-white border border-valBorder shrink-0" dir="ltr">Operator</button>
+                <button data-weapon="Outlaw" class="weapon-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-valCard text-gray-400 hover:text-white border border-valBorder shrink-0" dir="ltr">Outlaw</button>
+                <button data-weapon="Sheriff" class="weapon-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-valCard text-gray-400 hover:text-white border border-valBorder shrink-0" dir="ltr">Sheriff</button>
+                <button data-weapon="Spectre" class="weapon-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-valCard text-gray-400 hover:text-white border border-valBorder shrink-0" dir="ltr">Spectre</button>
+                <button data-weapon="Guardian" class="weapon-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-valCard text-gray-400 hover:text-white border border-valBorder shrink-0" dir="ltr">Guardian</button>
+                <button data-weapon="Ghost" class="weapon-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-valCard text-gray-400 hover:text-white border border-valBorder shrink-0" dir="ltr">Ghost</button>
+                <button data-weapon="Melee" class="weapon-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-valCard text-gray-400 hover:text-white border border-valBorder shrink-0">سكاكين (Melee)</button>
+            </div>
+        </section>
+
+        <!-- شبكة عرض البطاقات -->
+        <section id="bundlesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- يتم توليد البطاقات تلقائياً عبر JavaScript -->
+        </section>
+
+        <!-- رسالة عدم وجود نتائج -->
+        <div id="emptyState" class="hidden text-center py-16 px-4 rounded-2xl bg-valCard/50 border border-dashed border-valBorder">
+            <h3 class="text-lg font-bold text-white mb-1">لا توجد عناصر مطابقة لبحثك</h3>
+            <p class="text-sm text-gray-400 mb-4">جرّب تغيير الفئة أو مسح نص البحث.</p>
+            <button id="resetFiltersBtn" class="px-5 py-2.5 rounded-xl bg-valRed hover:bg-valRedDark text-white text-sm font-bold transition-colors">
+                إعادة ضبط الفلاتر
+            </button>
+        </div>
+
+    </main>
+
+    <!-- نافذة استعراض الحزمة التفاعلية (Modal) -->
+    <div id="inspectorModal" class="fixed inset-0 z-50 hidden items-center justify-center p-2 sm:p-4 md:p-6 bg-black/85 backdrop-blur-md overflow-y-auto">
+        <div class="bg-[#121c26] border border-valBorder rounded-2xl w-full max-w-5xl shadow-2xl overflow-hidden my-auto flex flex-col max-h-[92vh]">
+            
+            <!-- رأس النافذة -->
+            <div class="px-4 sm:px-6 py-4 bg-[#0d151d] border-b border-valBorder flex items-center justify-between gap-4 shrink-0">
+                <div class="flex items-center gap-3 flex-wrap">
+                    <span id="modalTierBadge" class="px-3 py-1 rounded-lg text-xs font-extrabold border"></span>
+                    <h2 id="modalBundleTitle" dir="ltr" class="font-valorant text-2xl sm:text-3xl font-bold text-white tracking-wide"></h2>
+                    <span id="modalBundlePrice" class="px-3 py-1 rounded-lg bg-valRed/15 border border-valRed/40 text-valRed text-xs font-extrabold"></span>
+                </div>
+                <button id="closeModalBtn" class="w-10 h-10 rounded-xl bg-valCard hover:bg-valRed text-gray-300 hover:text-white flex items-center justify-center transition-colors shrink-0" title="إغلاق">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- جسم النافذة القابل للتمرير -->
+            <div class="p-4 sm:p-6 overflow-y-auto space-y-6">
+                
+                <!-- قسم اختيار السلاح داخل الحزمة -->
+                <div>
+                    <div class="flex items-center justify-between mb-2.5 flex-wrap gap-2">
+                        <span class="text-xs sm:text-sm font-bold text-gray-300">اختر السلاح أو السكينة لاستعراض الشكل والألوان والفيديو:</span>
+                        <span id="modalWeaponPrice" class="text-xs font-bold text-amber-400"></span>
+                    </div>
+                    <div id="modalWeaponsList" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-2.5">
+                        <!-- أزرار الأسلحة -->
+                    </div>
+                </div>
+
+                <!-- منطقة العرض الرئيسية (صورة السلاح أو الفيديو + الألوان) -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+                    
+                    <!-- شاشة العرض المرئي (8 أعمدة) -->
+                    <div class="lg:col-span-8 rounded-2xl border border-valBorder weapon-render-bg relative overflow-hidden flex flex-col justify-between min-h-[260px] sm:min-h-[340px]">
+                        
+                        <!-- أزرار التبديل بين الصورة والفيديو -->
+                        <div class="p-3 flex items-center justify-between gap-2 z-10 bg-gradient-to-b from-black/60 to-transparent">
+                            <span id="selectedWeaponName" dir="ltr" class="font-valorant text-lg sm:text-xl font-bold text-white px-2"></span>
+                            <div class="flex items-center gap-1.5 bg-[#0b131b]/90 p-1 rounded-xl border border-valBorder">
+                                <button id="viewImageTab" class="px-3 py-1 rounded-lg text-xs font-bold bg-valRed text-white transition-all">
+                                    صورة السلاح
+                                </button>
+                                <button id="viewVideoTab" class="px-3 py-1 rounded-lg text-xs font-bold text-gray-300 hover:text-white transition-all flex items-center gap-1">
+                                    <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z"/>
+                                    </svg>
+                                    <span>فيديو الاستعراض</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- حاوية الصورة عالية الدقة -->
+                        <div id="imageViewerContainer" class="flex-1 flex items-center justify-center p-4 sm:p-8">
+                            <img id="modalWeaponRender" src="" alt="Weapon Render" class="max-h-56 sm:max-h-64 w-auto object-contain drop-shadow-[0_15px_25px_rgba(0,0,0,0.85)] transition-all duration-300">
+                        </div>
+
+                        <!-- حاوية مشغل الفيديو الرسمي -->
+                        <div id="videoViewerContainer" class="hidden flex-1 flex-col items-center justify-center bg-black relative">
+                            <video id="modalWeaponVideo" controls playsinline class="w-full h-full max-h-[320px] object-contain bg-black"></video>
+                            <div id="noVideoFallback" class="hidden p-6 text-center space-y-3">
+                                <p class="text-sm text-gray-300">لا يتوفر ملف فيديو مباشر لهذا العنصر في الـ API حالياً.</p>
+                                <div class="flex items-center justify-center gap-2 flex-wrap">
+                                    <a id="modalYoutubeDirectLink" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold inline-flex items-center gap-1.5">
+                                        <span>مشاهدة الاستعراض على YouTube</span>
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                                        </svg>
+                                    </a>
+                                    <button id="modalCopyYoutubeBtn" class="px-4 py-2 rounded-xl bg-valCard border border-valBorder text-white text-xs font-bold">
+                                        نسخ اسم الاستعراض
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- شريط اختيار الألوان (Chromas) -->
+                        <div class="p-3.5 bg-[#0b131b]/90 border-t border-valBorder/80 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+                            <div class="flex items-center gap-2 flex-wrap">
+                                <span class="text-xs font-bold text-gray-400">الألوان المتاحة (Chromas):</span>
+                                <div id="modalChromasContainer" class="flex items-center gap-2">
+                                    <!-- دوائر الألوان -->
+                                </div>
+                            </div>
+                            <span id="selectedChromaLabel" dir="ltr" class="text-xs font-semibold text-gray-300"></span>
+                        </div>
+                    </div>
+
+                    <!-- بطاقة التفاصيل والأسعار وصورة البانر الكاملة (4 أعمدة) -->
+                    <div class="lg:col-span-4 flex flex-col justify-between gap-4 bg-valCard rounded-2xl border border-valBorder p-4">
+                        <div class="space-y-3">
+                            <h3 class="text-sm font-bold text-white border-b border-valBorder pb-2">صورة الحزمة والأسعار</h3>
+                            <div class="rounded-xl overflow-hidden border border-valBorder bg-[#0f1923] aspect-video relative">
+                                <img id="modalBannerImg" src="" alt="Bundle Banner" class="w-full h-full object-cover">
+                            </div>
+
+                            <!-- ملاحظة خاصة إن وجدت -->
+                            <div id="modalSpecialNote" class="hidden p-2.5 rounded-xl bg-amber-500/10 border border-amber-500/30 text-[11px] text-amber-300 leading-relaxed"></div>
+
+                            <!-- جدول الأسعار -->
+                            <div class="space-y-2 pt-1 text-xs sm:text-sm">
+                                <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#111a24] border border-valBorder/70">
+                                    <span class="text-gray-400">سعر الحزمة / العنصر:</span>
+                                    <span id="detailBundlePrice" class="font-extrabold text-white"></span>
+                                </div>
+                                <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#111a24] border border-valBorder/70">
+                                    <span class="text-gray-400">سعر السلاح الواحد:</span>
+                                    <span id="detailGunPrice" class="font-extrabold text-amber-400"></span>
+                                </div>
+                                <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#111a24] border border-valBorder/70">
+                                    <span class="text-gray-400">سعر السكين (Melee):</span>
+                                    <span id="detailMeleePrice" class="font-extrabold text-valUltra"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="space-y-2">
+                            <a id="modalYoutubeExternalBtn" href="#" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-xl bg-valRed hover:bg-valRedDark text-white text-xs sm:text-sm font-bold transition-colors flex items-center justify-center gap-2">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                                </svg>
+                                <span>بحث استعراض يوتيوب مباشرة</span>
+                            </a>
+                            <button id="modalYoutubeSearchBtn" class="w-full py-2 px-4 rounded-xl bg-[#253545] hover:bg-[#32475c] text-gray-200 text-xs font-bold transition-colors flex items-center justify-center gap-2">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2"/>
+                                </svg>
+                                <span>نسخ اسم الاستعراض</span>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- إشعار منبثق (Toast) -->
+    <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] pointer-events-none opacity-0 translate-y-4 transition-all duration-300">
+        <div class="bg-[#0b131b] border border-valRed text-white px-5 py-3 rounded-2xl shadow-2xl flex items-center gap-3 text-xs sm:text-sm font-bold">
+            <span class="w-2.5 h-2.5 rounded-full bg-valRed animate-ping"></span>
+            <span id="toastMessage">تم النسخ بنجاح</span>
+        </div>
+    </div>
+
+    <script>
+        // القائمة الشاملة لجميع العناصر الـ 55 المستبعدة (محدثة حتى 2026)
+        const BUNDLES_CATALOG = [
+            // =========================================================
+            // 1. فئة Ultra Edition (6 حزم)
+            // =========================================================
+            {
+                id: 'elderflame',
+                name: 'Elderflame',
+                apiSearchName: 'Elderflame',
+                category: 'Ultra',
+                tierLabel: 'Ultra Edition',
+                isNew: false,
+                bundlePrice: '9,900 VP',
+                weaponPrice: '2,475 VP',
+                meleePrice: '4,950 VP',
+                weaponsList: ['Vandal', 'Operator', 'Frenzy', 'Judge', 'Elderflame Dagger'],
+                explicitSkinNames: ['Elderflame Vandal', 'Elderflame Operator', 'Elderflame Frenzy', 'Elderflame Judge', 'Elderflame Dagger']
+            },
+            {
+                id: 'evori-dreamwings',
+                name: 'Evori Dreamwings',
+                apiSearchName: 'Evori Dreamwings',
+                category: 'Ultra',
+                tierLabel: 'Ultra Edition',
+                isNew: false,
+                bundlePrice: '9,900 VP',
+                weaponPrice: '2,475 VP',
+                meleePrice: '4,950 VP',
+                weaponsList: ['Vandal', 'Spectre', 'Odin', 'Ghost', "Evori's Spellcaster"],
+                explicitSkinNames: ['Evori Dreamwings Vandal', 'Evori Dreamwings Spectre', 'Evori Dreamwings Odin', 'Evori Dreamwings Ghost', "Evori's Spellcaster"]
+            },
+            {
+                id: 'protocol-781-a',
+                name: 'Protocol 781-A',
+                apiSearchName: 'Protocol 781-A',
+                category: 'Ultra',
+                tierLabel: 'Ultra Edition',
+                isNew: false,
+                bundlePrice: '9,900 VP',
+                weaponPrice: '2,475 VP',
+                meleePrice: '4,950 VP',
+                weaponsList: ['Phantom', 'Spectre', 'Bulldog', 'Sheriff', 'Personal Administrative Melee Unit'],
+                explicitSkinNames: ['Protocol 781-A Phantom', 'Protocol 781-A Spectre', 'Protocol 781-A Bulldog', 'Protocol 781-A Sheriff', 'Personal Administrative Melee Unit']
+            },
+            {
+                id: 'radiant-entertainment-system',
+                name: 'Radiant Entertainment System',
+                apiSearchName: 'Radiant Entertainment System',
+                category: 'Ultra',
+                tierLabel: 'Ultra Edition',
+                isNew: false,
+                bundlePrice: '11,900 VP',
+                weaponPrice: '2,975 VP',
+                meleePrice: '5,950 VP',
+                weaponsList: ['Phantom', 'Operator', 'Bulldog', 'Ghost', 'Power Fist'],
+                explicitSkinNames: ['Radiant Entertainment System Phantom', 'Radiant Entertainment System Operator', 'Radiant Entertainment System Bulldog', 'Radiant Entertainment System Ghost', 'Power Fist']
+            },
+            {
+                id: 'phaseguard',
+                name: 'Phaseguard',
+                apiSearchName: 'Phaseguard',
+                category: 'Ultra',
+                tierLabel: 'Ultra Edition',
+                isNew: true,
+                releaseBadge: 'جديد 2025',
+                bundlePrice: '9,900 VP',
+                weaponPrice: '2,475 VP',
+                meleePrice: '4,950 VP',
+                weaponsList: ['Vandal', 'Outlaw', 'Bulldog', 'Ghost', 'Phaseguard Splitter'],
+                explicitSkinNames: ['Phaseguard Vandal', 'Phaseguard Outlaw', 'Phaseguard Bulldog', 'Phaseguard Ghost', 'Phaseguard Splitter']
+            },
+            {
+                id: 'ora-by-onetap',
+                name: 'ORA By OneTap',
+                apiSearchName: 'ORA',
+                category: 'Ultra',
+                tierLabel: 'Ultra Edition',
+                isNew: true,
+                releaseBadge: 'جديد 2025',
+                bundlePrice: '9,900 VP',
+                weaponPrice: '2,475 VP',
+                meleePrice: '4,950 VP',
+                weaponsList: ['Vandal', 'Phantom', 'Operator', 'Sheriff', 'ORA Melee'],
+                explicitSkinNames: ['ORA By OneTap Vandal', 'ORA By OneTap Phantom', 'ORA By OneTap Operator', 'ORA By OneTap Sheriff', 'ORA Melee', 'ORA by OneTap Vandal', 'ORA by OneTap Phantom', 'ORA by OneTap Operator', 'ORA by OneTap Sheriff']
+            },
+
+            // =========================================================
+            // 2. فئة Exclusive Edition (31 حزمة: 18 أساسية + 13 جديدة 2025–2026)
+            // =========================================================
+            {
+                id: 'araxys',
+                name: 'Araxys',
+                apiSearchName: 'Araxys',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: false,
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Vandal', 'Operator', 'Bulldog', 'Shorty', 'Bio Harvester'],
+                explicitSkinNames: ['Araxys Vandal', 'Araxys Operator', 'Araxys Bulldog', 'Araxys Shorty', 'Bio-harvester', 'Bio Harvester']
+            },
+            {
+                id: 'blastx',
+                name: 'BlastX',
+                apiSearchName: 'BlastX',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: false,
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Phantom', 'Spectre', 'Odin', 'Frenzy', 'Polymer KnifeTech Coated Knife'],
+                explicitSkinNames: ['BlastX Phantom', 'BlastX Spectre', 'BlastX Odin', 'BlastX Frenzy', 'BlastX Polymer KnifeTech Coated Knife']
+            },
+            {
+                id: 'chronovoid',
+                name: 'ChronoVoid',
+                apiSearchName: 'ChronoVoid',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: false,
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Vandal', 'Phantom', 'Judge', 'Sheriff', 'Terminus A Quo'],
+                explicitSkinNames: ['ChronoVoid Vandal', 'ChronoVoid Phantom', 'ChronoVoid Judge', 'ChronoVoid Sheriff', 'Terminus A Quo']
+            },
+            {
+                id: 'doombringer',
+                name: 'Doombringer',
+                apiSearchName: 'Doombringer',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: false,
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Phantom', 'Odin', 'Judge', 'Sheriff', 'Doombringer Battleaxe'],
+                explicitSkinNames: ['Doombringer Phantom', 'Doombringer Odin', 'Doombringer Judge', 'Doombringer Sheriff', 'Doombringer Battleaxe']
+            },
+            {
+                id: 'glitchpop',
+                name: 'Glitchpop',
+                apiSearchName: 'Glitchpop',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: false,
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Frenzy', 'Judge', 'Bulldog', 'Odin', 'Glitchpop Dagger', 'Vandal', 'Phantom', 'Operator'],
+                explicitSkinNames: ['Glitchpop Frenzy', 'Glitchpop Judge', 'Glitchpop Bulldog', 'Glitchpop Odin', 'Glitchpop Dagger', 'Glitchpop Vandal', 'Glitchpop Phantom', 'Glitchpop Operator', 'Glitchpop Axe']
+            },
+            {
+                id: 'imperium',
+                name: 'Imperium',
+                apiSearchName: 'Imperium',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: false,
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Vandal', 'Operator', 'Judge', 'Sheriff', 'Blades of Imperium'],
+                explicitSkinNames: ['Imperium Vandal', 'Imperium Operator', 'Imperium Judge', 'Imperium Sheriff', 'Blades of Imperium']
+            },
+            {
+                id: 'kuronami',
+                name: 'Kuronami',
+                apiSearchName: 'Kuronami',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: false,
+                bundlePrice: '9,500 VP',
+                weaponPrice: '2,375 VP',
+                meleePrice: '5,350 VP',
+                weaponsList: ['Vandal', 'Spectre', 'Marshal', 'Sheriff', 'Kuronami no Yaiba'],
+                explicitSkinNames: ['Kuronami Vandal', 'Kuronami Spectre', 'Kuronami Marshal', 'Kuronami Sheriff', 'Kuronami no Yaiba']
+            },
+            {
+                id: 'mystbloom',
+                name: 'Mystbloom',
+                apiSearchName: 'Mystbloom',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: false,
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Phantom', 'Operator', 'Judge', 'Sheriff', 'Mystbloom Kunai'],
+                explicitSkinNames: ['Mystbloom Phantom', 'Mystbloom Operator', 'Mystbloom Judge', 'Mystbloom Sheriff', 'Mystbloom Kunai']
+            },
+            {
+                id: 'neo-frontier',
+                name: 'Neo Frontier',
+                apiSearchName: 'Neo Frontier',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: false,
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Phantom', 'Odin', 'Marshal', 'Sheriff', 'Neo Frontier Axe'],
+                explicitSkinNames: ['Neo Frontier Phantom', 'Neo Frontier Odin', 'Neo Frontier Marshal', 'Neo Frontier Sheriff', 'Neo Frontier Axe']
+            },
+            {
+                id: 'nocturnum',
+                name: 'Nocturnum',
+                apiSearchName: 'Nocturnum',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: false,
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Phantom', 'Bulldog', 'Marshal', 'Classic', 'Nocturnum Scythe'],
+                explicitSkinNames: ['Nocturnum Phantom', 'Nocturnum Bulldog', 'Nocturnum Marshal', 'Nocturnum Classic', 'Nocturnum Scythe']
+            },
+            {
+                id: 'overdrive',
+                name: 'Overdrive',
+                apiSearchName: 'Overdrive',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: false,
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Vandal', 'Stinger', 'Bucky', 'Sheriff', 'Overdrive Blade'],
+                explicitSkinNames: ['Overdrive Vandal', 'Overdrive Stinger', 'Overdrive Bucky', 'Overdrive Sheriff', 'Overdrive Blade']
+            },
+            {
+                id: 'prelude-to-chaos',
+                name: 'Prelude to Chaos',
+                apiSearchName: 'Prelude to Chaos',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: false,
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Vandal', 'Operator', 'Stinger', 'Shorty', 'Blade of Chaos'],
+                explicitSkinNames: ['Prelude to Chaos Vandal', 'Prelude to Chaos Operator', 'Prelude to Chaos Stinger', 'Prelude to Chaos Shorty', 'Blade of Chaos']
+            },
+            {
+                id: 'primordium',
+                name: 'Primordium',
+                apiSearchName: 'Primordium',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: false,
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Vandal', 'Phantom', 'Spectre', 'Shorty', 'Blades of Primordia'],
+                explicitSkinNames: ['Primordium Vandal', 'Primordium Phantom', 'Primordium Spectre', 'Primordium Shorty', 'Blades of Primordia']
+            },
+            {
+                id: 'rgx-11z-pro',
+                name: 'RGX 11z Pro',
+                apiSearchName: 'RGX 11z Pro',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: false,
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Vandal', 'Stinger', 'Guardian', 'Frenzy', 'RGX 11z Pro Blade', 'Phantom', 'Operator'],
+                explicitSkinNames: ['RGX 11z Pro Vandal', 'RGX 11z Pro Stinger', 'RGX 11z Pro Guardian', 'RGX 11z Pro Frenzy', 'RGX 11z Pro Blade', 'RGX 11z Pro Phantom', 'RGX 11z Pro Operator', 'RGX 11z Pro Firefly', 'RGX 11z Pro Karambit']
+            },
+            {
+                id: 'ruination',
+                name: 'Ruination',
+                apiSearchName: 'Ruination',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: false,
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Phantom', 'Guardian', 'Spectre', 'Ghost', 'Broken Blade of the Ruined King'],
+                explicitSkinNames: ['Ruination Phantom', 'Ruination Guardian', 'Ruination Spectre', 'Ruination Ghost', 'Broken Blade of the Ruined King']
+            },
+            {
+                id: 'sentinels-of-light',
+                name: 'Sentinels of Light',
+                apiSearchName: 'Sentinels of Light',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: false,
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Vandal', 'Operator', 'Ares', 'Sheriff', 'Relic of the Sentinel', 'Phantom'],
+                explicitSkinNames: ['Sentinels of Light Vandal', 'Sentinels of Light Operator', 'Sentinels of Light Ares', 'Sentinels of Light Sheriff', 'Relic of the Sentinel', 'Sentinels of Light Phantom', 'Relic Stone Daggers']
+            },
+            {
+                id: 'singularity',
+                name: 'Singularity',
+                apiSearchName: 'Singularity',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: false,
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Phantom', 'Spectre', 'Ares', 'Sheriff', 'Singularity Knife', 'Vandal'],
+                explicitSkinNames: ['Singularity Phantom', 'Singularity Spectre', 'Singularity Ares', 'Singularity Sheriff', 'Singularity Knife', 'Singularity Vandal', 'Singularity Butterfly Knife']
+            },
+            {
+                id: 'spectrum',
+                name: 'Spectrum',
+                apiSearchName: 'Spectrum',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: false,
+                bundlePrice: '10,700 VP',
+                weaponPrice: '2,675 VP',
+                meleePrice: '5,350 VP',
+                weaponsList: ['Phantom', 'Bulldog', 'Guardian', 'Classic', 'Waveform'],
+                explicitSkinNames: ['Spectrum Phantom', 'Spectrum Bulldog', 'Spectrum Guardian', 'Spectrum Classic', 'Waveform']
+            },
+
+            // --- حزم Exclusive الجديدة (2025 - 2026) ---
+            {
+                id: 'araxys-2',
+                name: 'Araxys 2.0',
+                apiSearchName: 'Araxys',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: true,
+                releaseBadge: 'جديد 2025–2026',
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Phantom', 'Guardian', 'Outlaw', 'Sheriff', 'Bio-Atomizers'],
+                explicitSkinNames: ['Araxys Phantom', 'Araxys Guardian', 'Araxys Outlaw', 'Araxys Sheriff', 'Bio-Atomizers']
+            },
+            {
+                id: 'cyrax',
+                name: 'CYRAX',
+                apiSearchName: 'CYRAX',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: true,
+                releaseBadge: 'جديد 2025–2026',
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Vandal', 'Ghost', 'Guardian', 'Stinger', 'CYRAX Fanblade'],
+                explicitSkinNames: ['CYRAX Vandal', 'CYRAX Ghost', 'CYRAX Guardian', 'CYRAX Stinger', 'CYRAX Fanblade']
+            },
+            {
+                id: 'divergence',
+                name: 'Divergence',
+                apiSearchName: 'Divergence',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: true,
+                releaseBadge: 'جديد 2025–2026',
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Vandal', 'Judge', 'Classic', 'Staff Melee'],
+                explicitSkinNames: ['Divergence Vandal', 'Divergence Judge', 'Divergence Classic', 'Divergence Staff']
+            },
+            {
+                id: 'exo-collection',
+                name: 'EX.O Collection',
+                apiSearchName: 'EX.O',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: true,
+                releaseBadge: 'جديد 2025–2026',
+                bundlePrice: '9,500 VP',
+                weaponPrice: '2,375 VP',
+                meleePrice: '5,350 VP',
+                weaponsList: ['Vandal', 'Outlaw', 'Spectre', 'Sheriff', 'EX.O Edge Katana'],
+                explicitSkinNames: ['EX.O Vandal', 'EX.O Outlaw', 'EX.O Spectre', 'EX.O Sheriff', 'EX.O Edge']
+            },
+            {
+                id: 'splash-x',
+                name: 'Splash X',
+                apiSearchName: 'Splash X',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: true,
+                releaseBadge: 'جديد 2025–2026',
+                bundlePrice: '6,700–8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Vandal', 'Operator', 'Splash X Gloves'],
+                explicitSkinNames: ['Splash X Vandal', 'Splash X Operator', 'Splash X Gloves']
+            },
+            {
+                id: 'bubblegum-deathwish',
+                name: 'Bubblegum Deathwish',
+                apiSearchName: 'Bubblegum Deathwish',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: true,
+                releaseBadge: 'جديد 2025–2026',
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Phantom', 'Stinger', 'Sheriff', 'Chainsaw Melee'],
+                explicitSkinNames: ['Bubblegum Deathwish Phantom', 'Bubblegum Deathwish Stinger', 'Bubblegum Deathwish Sheriff', 'Bubblegum Deathwish Chainsaw']
+            },
+            {
+                id: 'prelude-to-chaos-2',
+                name: 'Prelude to Chaos 2.0',
+                apiSearchName: 'Prelude to Chaos',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: true,
+                releaseBadge: 'جديد 2025–2026',
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Phantom', 'Bulldog', 'Sheriff', 'Outlaw', 'Chaos Melee'],
+                explicitSkinNames: ['Prelude to Chaos Phantom', 'Prelude to Chaos Bulldog', 'Prelude to Chaos Sheriff', 'Prelude to Chaos Outlaw']
+            },
+            {
+                id: 'dolmirs-revenge',
+                name: "Dolmir's Revenge",
+                apiSearchName: "Dolmir's Revenge",
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: true,
+                releaseBadge: 'جديد 2025–2026',
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Vandal', 'Guardian', 'Odin', 'Classic', "Dolmir's Greatsword"],
+                explicitSkinNames: ["Dolmir's Revenge Vandal", "Dolmir's Revenge Guardian", "Dolmir's Revenge Odin", "Dolmir's Revenge Classic", "Dolmir's Greatsword"]
+            },
+            {
+                id: 'mystbloom-2',
+                name: 'Mystbloom 2.0',
+                apiSearchName: 'Mystbloom',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: true,
+                releaseBadge: 'جديد 2025–2026',
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Vandal', 'Ghost', 'Outlaw', 'Ares', 'Mystbloom Fan'],
+                explicitSkinNames: ['Mystbloom Vandal', 'Mystbloom Ghost', 'Mystbloom Outlaw', 'Mystbloom Ares', 'Mystbloom Fan']
+            },
+            {
+                id: 'ayakashi',
+                name: 'Ayakashi',
+                apiSearchName: 'Ayakashi',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: true,
+                releaseBadge: 'جديد 2025–2026',
+                bundlePrice: '7,100–8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Phantom', 'Ghost', 'Kogitsune Dual Katanas'],
+                explicitSkinNames: ['Ayakashi Phantom', 'Ayakashi Ghost', 'Kogitsune']
+            },
+            {
+                id: 'blackthorn',
+                name: 'Blackthorn',
+                apiSearchName: 'Blackthorn',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: true,
+                releaseBadge: 'جديد 2025–2026',
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Vandal', 'Phantom', 'Sheriff', 'Blackthorn Melee'],
+                explicitSkinNames: ['Blackthorn Vandal', 'Blackthorn Phantom', 'Blackthorn Sheriff', 'Blackthorn Blade']
+            },
+            {
+                id: 'aeris',
+                name: 'AERIS',
+                apiSearchName: 'AERIS',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: true,
+                releaseBadge: 'جديد 2025–2026',
+                bundlePrice: '9,500 VP',
+                weaponPrice: '2,375 VP',
+                meleePrice: '4,750 VP',
+                weaponsList: ['Vandal', 'Guardian', 'Marshal', 'Bandit', 'Suit of Aeris'],
+                explicitSkinNames: ['AERIS Vandal', 'AERIS Guardian', 'AERIS Marshal', 'AERIS Bandit', 'Suit of Aeris']
+            },
+            {
+                id: 'popmonz',
+                name: 'POPMONZ',
+                apiSearchName: 'POPMONZ',
+                category: 'Exclusive',
+                tierLabel: 'Exclusive Edition',
+                isNew: true,
+                releaseBadge: 'جديد 2026',
+                bundlePrice: '8,700 VP',
+                weaponPrice: '2,175 VP',
+                meleePrice: '4,350 VP',
+                weaponsList: ['Vandal', 'Phantom', 'Sheriff', 'POPMONZ Melee'],
+                explicitSkinNames: ['POPMONZ Vandal', 'POPMONZ Phantom', 'POPMONZ Sheriff', 'POPMONZ Melee']
+            },
+
+            // =========================================================
+            // 3. سكاكين Premium المستبعدة (> 3,550 VP) - 10 سكاكين
+            // =========================================================
+            {
+                id: 'onimaru-kunitsuna',
+                name: 'Onimaru Kunitsuna',
+                apiSearchName: 'Onimaru Kunitsuna',
+                parentBundleName: 'Oni 2.0',
+                category: 'PremiumMelee',
+                tierLabel: 'سكين Premium مستبعد',
+                isNew: false,
+                bundlePrice: '5,350 VP (السكين)',
+                weaponPrice: '1,775 VP (تأتي بالنايت ماركت)',
+                meleePrice: '5,350 VP',
+                specialNote: 'أسلحة حزمة Oni 2.0 (Vandal, Phantom, Bulldog, Frenzy, Ares) تظهر في النايت ماركت عادي، لكن السكينة مستبعدة لتخطيها سقف 3,550 VP.',
+                weaponsList: ['Melee (Katana)', 'Oni 2.0 Bundle'],
+                explicitSkinNames: ['Onimaru Kunitsuna']
+            },
+            {
+                id: 'reaver-karambit',
+                name: 'Reaver Karambit',
+                apiSearchName: 'Reaver Karambit',
+                parentBundleName: 'Reaver 2.0',
+                category: 'PremiumMelee',
+                tierLabel: 'سكين Premium مستبعد',
+                isNew: false,
+                bundlePrice: '4,350 VP (السكين)',
+                weaponPrice: '1,775 VP (تأتي بالنايت ماركت)',
+                meleePrice: '4,350 VP',
+                specialNote: 'أسلحة حزمة Reaver 2.0 (Phantom, Spectre, Ghost, Odin) تظهر في النايت ماركت، بينما السكينة مستبعدة لأن سعرها 4,350 VP.',
+                weaponsList: ['Melee (Karambit)', 'Reaver 2.0 Bundle'],
+                explicitSkinNames: ['Reaver Karambit']
+            },
+            {
+                id: 'reaver-butterfly',
+                name: 'Reaver Butterfly Knife',
+                apiSearchName: 'Reaver Butterfly',
+                parentBundleName: 'Reaver',
+                category: 'PremiumMelee',
+                tierLabel: 'سكين Premium مستبعد',
+                isNew: false,
+                bundlePrice: '4,350 VP (السكين)',
+                weaponPrice: '1,775 VP (تأتي بالنايت ماركت)',
+                meleePrice: '4,350 VP',
+                specialNote: 'أسلحة Reaver تظهر في النايت ماركت عادي، لكن سكينة الفراشة مستبعدة لتخطيها 3,550 VP.',
+                weaponsList: ['Melee (Butterfly)', 'Reaver'],
+                explicitSkinNames: ['Reaver Butterfly Knife', 'Reaver Knife']
+            },
+            {
+                id: 'xerofang-knife',
+                name: 'XERØFANG Knife',
+                apiSearchName: 'XERØFANG',
+                parentBundleName: 'XERØFANG',
+                category: 'PremiumMelee',
+                tierLabel: 'سكين Premium مستبعد',
+                isNew: false,
+                bundlePrice: '4,350 VP (السكين)',
+                weaponPrice: '1,775 VP (تأتي بالنايت ماركت)',
+                meleePrice: '4,350 VP',
+                specialNote: 'أسلحة XERØFANG (Vandal & Ghost) تظهر في النايت ماركت، لكن السكينة مستبعدة لأن سعرها 4,350 VP.',
+                weaponsList: ['Melee (Knife)', 'XERØFANG'],
+                explicitSkinNames: ['XERØFANG Knife']
+            },
+            {
+                id: 'ion-karambit',
+                name: 'Ion Karambit',
+                apiSearchName: 'Ion Karambit',
+                parentBundleName: 'Ion 2.0',
+                category: 'PremiumMelee',
+                tierLabel: 'سكين Premium مستبعد',
+                isNew: false,
+                bundlePrice: '4,350 VP (السكين)',
+                weaponPrice: '1,775 VP (تأتي بالنايت ماركت)',
+                meleePrice: '4,350 VP',
+                specialNote: 'أسلحة Ion 2.0 (Vandal, Spectre, Frenzy, Ares) تظهر في النايت ماركت، لكن الكارامبيت مستبعد لتخطيه 3,550 VP.',
+                weaponsList: ['Melee (Karambit)', 'Ion 2.0'],
+                explicitSkinNames: ['Ion Karambit']
+            },
+            {
+                id: 'bolt-knife',
+                name: 'Bolt Knife',
+                apiSearchName: 'Bolt Knife',
+                parentBundleName: 'Bolt',
+                category: 'PremiumMelee',
+                tierLabel: 'سكين Premium مستبعد',
+                isNew: false,
+                bundlePrice: '4,350 VP (السكين)',
+                weaponPrice: '1,775 VP (تأتي بالنايت ماركت)',
+                meleePrice: '4,350 VP',
+                specialNote: 'أسلحة حزمة Bolt تظهر في النايت ماركت عادي، بينما السكينة مستبعدة لسعرها (4,350 VP).',
+                weaponsList: ['Melee (Knife)', 'Bolt'],
+                explicitSkinNames: ['Bolt Knife']
+            },
+            {
+                id: 'helix-daggers',
+                name: 'Helix Daggers',
+                apiSearchName: 'Helix Daggers',
+                parentBundleName: 'Helix',
+                category: 'PremiumMelee',
+                tierLabel: 'سكين Premium مستبعد',
+                isNew: false,
+                bundlePrice: '4,350 VP (السكين)',
+                weaponPrice: '1,775 VP (تأتي بالنايت ماركت)',
+                meleePrice: '4,350 VP',
+                specialNote: 'أسلحة حزمة Helix تظهر في النايت ماركت، لكن الخناجر المزدوجة مستبعدة لتخطيها سقف 3,550 VP.',
+                weaponsList: ['Melee (Daggers)', 'Helix'],
+                explicitSkinNames: ['Helix Daggers']
+            },
+            {
+                id: 'eternal-sovereign',
+                name: 'Eternal Sovereign',
+                apiSearchName: 'Eternal Sovereign',
+                parentBundleName: 'Sovereign 2.0',
+                category: 'PremiumMelee',
+                tierLabel: 'سكين Premium مستبعد',
+                isNew: false,
+                bundlePrice: '4,350 VP (السكين)',
+                weaponPrice: '1,775 VP (تأتي بالنايت ماركت)',
+                meleePrice: '4,350 VP',
+                specialNote: 'أسلحة Sovereign 2.0 (Phantom, Odin, Judge, Frenzy) تظهر في النايت ماركت، والسكينة فقط مستبعدة.',
+                weaponsList: ['Melee (Sword)', 'Sovereign 2.0'],
+                explicitSkinNames: ['Eternal Sovereign']
+            },
+            {
+                id: 'ruyi-staff',
+                name: 'Ruyi Staff',
+                apiSearchName: 'Ruyi Staff',
+                parentBundleName: 'Valiant Hero',
+                category: 'PremiumMelee',
+                tierLabel: 'سكين Premium مستبعد',
+                isNew: false,
+                bundlePrice: '4,350 VP (السكين)',
+                weaponPrice: '1,775 VP (تأتي بالنايت ماركت)',
+                meleePrice: '4,350 VP',
+                specialNote: 'أسلحة Valiant Hero (Vandal, Operator, Ghost, Ares) تظهر في النايت ماركت، بينما العصا مستبعدة (4,350 VP).',
+                weaponsList: ['Melee (Staff)', 'Valiant Hero'],
+                explicitSkinNames: ['Ruyi Staff']
+            },
+            {
+                id: 'magepunk-sparkswitch',
+                name: 'Magepunk Sparkswitch',
+                apiSearchName: 'Magepunk Sparkswitch',
+                parentBundleName: 'Magepunk 3.0',
+                category: 'PremiumMelee',
+                tierLabel: 'سكين Premium مستبعد',
+                isNew: false,
+                bundlePrice: '4,350 VP (السكين)',
+                weaponPrice: '1,775 VP (تأتي بالنايت ماركت)',
+                meleePrice: '4,350 VP',
+                specialNote: 'أسلحة Magepunk 3.0 (Vandal & Phantom) تظهر في النايت ماركت، بينما سكينة الفراشة Sparkswitch مستبعدة.',
+                weaponsList: ['Melee (Butterfly)', 'Magepunk 3.0'],
+                explicitSkinNames: ['Magepunk Sparkswitch']
+            },
+
+            // =========================================================
+            // 4. فئة Limited Edition (8 حزم محدودة لا تعود نهائياً)
+            // =========================================================
+            {
+                id: 'champions-2021',
+                name: 'Champions 2021',
+                apiSearchName: 'Champions 2021',
+                category: 'Limited',
+                tierLabel: 'Limited Edition',
+                isNew: false,
+                bundlePrice: '6,263 VP',
+                weaponPrice: '2,675 VP',
+                meleePrice: '5,350 VP',
+                specialNote: 'حزمة محدودة لبطولة العالم 2021 — لا تعود للمتجر اليومي ولا النايت ماركت أبداً.',
+                weaponsList: ['Vandal', 'Champions 2021 Karambit'],
+                explicitSkinNames: ['Champions 2021 Vandal', 'Champions 2021 Karambit']
+            },
+            {
+                id: 'champions-2022',
+                name: 'Champions 2022',
+                apiSearchName: 'Champions 2022',
+                category: 'Limited',
+                tierLabel: 'Limited Edition',
+                isNew: false,
+                bundlePrice: '6,167 VP',
+                weaponPrice: '2,675 VP',
+                meleePrice: '5,350 VP',
+                specialNote: 'حزمة محدودة لبطولة العالم 2022 — مستبعدة نهائياً من المتجر والنايت ماركت.',
+                weaponsList: ['Phantom', 'Champions 2022 Butterfly Knife'],
+                explicitSkinNames: ['Champions 2022 Phantom', 'Champions 2022 Butterfly Knife']
+            },
+            {
+                id: 'champions-2023',
+                name: 'Champions 2023',
+                apiSearchName: 'Champions 2023',
+                category: 'Limited',
+                tierLabel: 'Limited Edition',
+                isNew: false,
+                bundlePrice: '6,167 VP',
+                weaponPrice: '2,675 VP',
+                meleePrice: '5,350 VP',
+                specialNote: 'حزمة محدودة لبطولة العالم 2023 — مستبعدة نهائياً من المتجر والنايت ماركت.',
+                weaponsList: ['Vandal', 'Champions 2023 Kunai'],
+                explicitSkinNames: ['Champions 2023 Vandal', 'Champions 2023 Kunai']
+            },
+            {
+                id: 'champions-2024',
+                name: 'Champions 2024',
+                apiSearchName: 'Champions 2024',
+                category: 'Limited',
+                tierLabel: 'Limited Edition',
+                isNew: false,
+                bundlePrice: '6,167 VP',
+                weaponPrice: '2,675 VP',
+                meleePrice: '5,350 VP',
+                specialNote: 'حزمة محدودة لبطولة العالم 2024 — مستبعدة نهائياً من المتجر والنايت ماركت.',
+                weaponsList: ['Phantom', 'Champions 2024 Blade'],
+                explicitSkinNames: ['Champions 2024 Phantom', 'Champions 2024 Blade']
+            },
+            {
+                id: 'champions-2025',
+                name: 'Champions 2025',
+                apiSearchName: 'Champions 2025',
+                category: 'Limited',
+                tierLabel: 'Limited Edition',
+                isNew: true,
+                releaseBadge: 'جديد 2025',
+                bundlePrice: '6,620 VP',
+                weaponPrice: '2,675 VP',
+                meleePrice: '5,350 VP',
+                specialNote: 'حزمة محدودة لبطولة العالم 2025 — حصرية لفترة البطولة فقط ولا تأتي في النايت ماركت.',
+                weaponsList: ['Vandal', 'Champions 2025 Melee'],
+                explicitSkinNames: ['Champions 2025 Vandal', 'Champions 2025 Butterfly Knife', 'Champions 2025 Karambit', 'Champions 2025 Melee']
+            },
+            {
+                id: 'champions-2026',
+                name: 'Champions 2026',
+                apiSearchName: 'Champions 2026',
+                category: 'Limited',
+                tierLabel: 'Limited Edition',
+                isNew: true,
+                releaseBadge: 'جديد 2026',
+                bundlePrice: '6,620 VP',
+                weaponPrice: '2,675 VP',
+                meleePrice: '5,350 VP',
+                specialNote: 'حزمة محدودة لبطولة العالم 2026 — حصرية لفترة البطولة فقط ولا تأتي في النايت ماركت.',
+                weaponsList: ['Phantom', 'Champions 2026 Melee'],
+                explicitSkinNames: ['Champions 2026 Phantom', 'Champions 2026 Melee']
+            },
+            {
+                id: 'arcane',
+                name: 'Arcane',
+                apiSearchName: 'Arcane',
+                category: 'Limited',
+                tierLabel: 'Limited Edition',
+                isNew: false,
+                bundlePrice: '2,377 – 5,925 VP',
+                weaponPrice: '2,375 VP',
+                meleePrice: '5,350 VP',
+                specialNote: 'تعاون Riot x Arcane (Arcane Sheriff & Arcane Gauntlets) — سكنات محدودة لا تعود أبداً.',
+                weaponsList: ['Sheriff', 'Vandal', 'Arcane Gauntlets'],
+                explicitSkinNames: ['Arcane Sheriff', 'Arcane Vandal', 'Arcane Gauntlets']
+            },
+            {
+                id: 'vct-lock-in',
+                name: 'VCT LOCK//IN Misericórdia',
+                apiSearchName: 'Misericórdia',
+                category: 'Limited',
+                tierLabel: 'Limited Edition',
+                isNew: false,
+                bundlePrice: '5,440 VP',
+                weaponPrice: '—',
+                meleePrice: '5,440 VP',
+                specialNote: 'سكين بطولة VCT LOCK//IN بـ 4 ألوان تمثل مناطق البطولة — محدودة ولا تأتي في النايت ماركت.',
+                weaponsList: ['Melee (4 Regional Variants)'],
+                explicitSkinNames: ['VCT LOCK//IN Misericórdia']
+            }
+        ];
+
+        // حالة التطبيق
+        let currentTierFilter = 'all';
+        let currentWeaponFilter = 'all';
+        let searchQuery = '';
+        let wishlist = [];
+        let apiLoaded = false;
+
+        // تخزين بيانات الـ API المربوطة بكل عنصر
+        const enrichedBundlesMap = {};
+
+        try {
+            const saved = localStorage.getItem('valorant_excluded_wishlist_v3');
+            if (saved) wishlist = JSON.parse(saved);
+        } catch (e) {
+            wishlist = [];
+        }
+
+        // عناصر DOM
+        const bundlesGrid = document.getElementById('bundlesGrid');
+        const emptyState = document.getElementById('emptyState');
+        const searchInput = document.getElementById('searchInput');
+        const clearSearchBtn = document.getElementById('clearSearchBtn');
+        const displayedCountEl = document.getElementById('displayedCount');
+        const wishlistCountEl = document.getElementById('wishlistCount');
+        const apiStatusBadge = document.getElementById('apiStatusBadge');
+        const toastEl = document.getElementById('toast');
+        const toastMessageEl = document.getElementById('toastMessage');
+        let toastTimeout;
+
+        // طي وفتح بانر القواعد
+        const toggleRulesBtn = document.getElementById('toggleRulesBtn');
+        const rulesDetailsPanel = document.getElementById('rulesDetailsPanel');
+        const toggleRulesText = document.getElementById('toggleRulesText');
+        const toggleRulesIcon = document.getElementById('toggleRulesIcon');
+
+        toggleRulesBtn.addEventListener('click', () => {
+            const isHidden = rulesDetailsPanel.classList.contains('hidden');
+            rulesDetailsPanel.classList.toggle('hidden');
+            toggleRulesText.textContent = isHidden ? 'إخفاء تفاصيل القوانين' : 'عرض تفاصيل القوانين';
+            toggleRulesIcon.classList.toggle('rotate-180', isHidden);
+        });
+
+        // إشعار Toast
+        function showToast(message) {
+            toastMessageEl.textContent = message;
+            toastEl.classList.remove('opacity-0', 'translate-y-4');
+            toastEl.classList.add('opacity-100', 'translate-y-0');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toastEl.classList.remove('opacity-100', 'translate-y-0');
+                toastEl.classList.add('opacity-0', 'translate-y-4');
+            }, 2600);
+        }
+
+        // نسخ نص للحافظة
+        function copyTextToClipboard(text) {
+            const tempInput = document.createElement('textarea');
+            tempInput.value = text;
+            tempInput.setAttribute('readonly', '');
+            tempInput.style.position = 'absolute';
+            tempInput.style.left = '-9999px';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast(`تم النسخ: "${text}"`);
+            } catch (err) {
+                showToast('تعذر النسخ تلقائياً');
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // حفظ المفضلة
+        function toggleWishlist(event, bundleId, bundleName) {
+            event.stopPropagation();
+            const idx = wishlist.indexOf(bundleId);
+            if (idx === -1) {
+                wishlist.push(bundleId);
+                showToast(`تمت إضافة ${bundleName} للمفضلة`);
+            } else {
+                wishlist.splice(idx, 1);
+                showToast(`تمت إزالة ${bundleName} من المفضلة`);
+            }
+            try {
+                localStorage.setItem('valorant_excluded_wishlist_v3', JSON.stringify(wishlist));
+            } catch (e) {}
+            wishlistCountEl.textContent = wishlist.length;
+            renderCards();
+        }
+
+        // جلب البيانات الحية من valorant-api.com (/bundles, /weapons/skins, /themes)
+        async function fetchValorantAssets() {
+            try {
+                const [bundlesRes, skinsRes, themesRes] = await Promise.all([
+                    fetch('https://valorant-api.com/v1/bundles'),
+                    fetch('https://valorant-api.com/v1/weapons/skins'),
+                    fetch('https://valorant-api.com/v1/themes')
+                ]);
+
+                const bundlesJson = await bundlesRes.json();
+                const skinsJson = await skinsRes.json();
+                const themesJson = await themesRes.json();
+
+                const apiBundles = bundlesJson.data || [];
+                const apiSkins = skinsJson.data || [];
+                const apiThemes = themesJson.data || [];
+
+                BUNDLES_CATALOG.forEach(item => {
+                    const searchLower = item.apiSearchName.toLowerCase();
+                    const parentLower = (item.parentBundleName || item.apiSearchName).toLowerCase();
+
+                    // 1. البحث عن صورة البانر في bundles أو themes
+                    const matchedBundles = apiBundles.filter(b =>
+                        b.displayName && (
+                            b.displayName.toLowerCase().includes(parentLower) ||
+                            b.displayName.toLowerCase().includes(searchLower)
+                        )
+                    );
+                    const primaryBundle = matchedBundles.find(b => b.displayName.toLowerCase() === parentLower) || matchedBundles[0];
+
+                    const matchedTheme = apiThemes.find(t =>
+                        t.displayName && (
+                            t.displayName.toLowerCase() === parentLower ||
+                            t.displayName.toLowerCase().includes(searchLower)
+                        )
+                    );
+
+                    // 2. البحث عن جميع الأسلحة والسكاكين التابعة للعنصر
+                    const explicitLower = item.explicitSkinNames.map(n => n.toLowerCase());
+                    let matchedSkins = apiSkins.filter(skin => {
+                        if (!skin.displayName) return false;
+                        const sName = skin.displayName.toLowerCase();
+                        if (explicitLower.includes(sName)) return true;
+                        // للحزم الكاملة نطابق بداية الاسم مع تجنب تداخل 1.0 و 2.0 قدر الإمكان
+                        if (item.category !== 'PremiumMelee' && sName.startsWith(searchLower + ' ')) {
+                            // إذا كانت الحزمة 1.0 وتحتوي القائمة الصريحة على أسلحتها، نفضل القائمة الصريحة إذا وجدت
+                            return true;
+                        }
+                        return false;
+                    });
+
+                    // إذا وُجدت مطابقة دقيقة للأسماء الصريحة (خاصة لحزم 1.0 vs 2.0)، نستخدمها لتجنب خلط الإصدارين
+                    const exactMatches = matchedSkins.filter(s => explicitLower.includes(s.displayName.toLowerCase()));
+                    if (exactMatches.length > 0) {
+                        matchedSkins = exactMatches;
+                    }
+
+                    // ترتيب الأسلحة بحيث تظهر البنادق الأساسية أولاً ثم السكاكين
+                    const priorityOrder = ['vandal', 'phantom', 'operator', 'outlaw', 'sheriff', 'spectre', 'guardian', 'bulldog', 'marshal', 'ghost', 'classic'];
+                    matchedSkins.sort((a, b) => {
+                        const aName = a.displayName.toLowerCase();
+                        const bName = b.displayName.toLowerCase();
+                        const aIdx = priorityOrder.findIndex(w => aName.includes(w));
+                        const bIdx = priorityOrder.findIndex(w => bName.includes(w));
+                        const scoreA = aIdx === -1 ? 99 : aIdx;
+                        const scoreB = bIdx === -1 ? 99 : bIdx;
+                        return scoreA - scoreB;
+                    });
+
+                    // إذا كانت سكينة منفردة ولم نجد بانر، نستخدم صورة السكينة عالية الدقة كبانر عرض
+                    const fallbackSkinBanner = matchedSkins[0]?.chromas?.[0]?.fullRender || matchedSkins[0]?.displayIcon || null;
+
+                    enrichedBundlesMap[item.id] = {
+                        bannerUrl: primaryBundle?.displayIcon || primaryBundle?.verticalPromoImage || matchedTheme?.displayIcon || (item.category === 'PremiumMelee' ? fallbackSkinBanner : null),
+                        isKnifeHeroBanner: !primaryBundle?.displayIcon && item.category === 'PremiumMelee' && Boolean(fallbackSkinBanner),
+                        skins: matchedSkins
+                    };
+                });
+
+                apiLoaded = true;
+                apiStatusBadge.textContent = '✓ الصور الرسمية جاهزة';
+                apiStatusBadge.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30';
+                renderCards();
+
+            } catch (error) {
+                console.error('Error fetching Valorant API:', error);
+                apiStatusBadge.textContent = 'وضع العرض المحلي (تعذر جلب الصور)';
+                apiStatusBadge.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-red-500/15 text-red-400 border border-red-500/30';
+                apiLoaded = true;
+                renderCards();
+            }
+        }
+
+        // الحصول على ألوان الشارة حسب الفئة
+        function getCategoryStyles(category) {
+            switch (category) {
+                case 'Ultra':
+                    return {
+                        badge: 'bg-valUltra/15 text-valUltra border-valUltra/40',
+                        dot: 'bg-valUltra',
+                        accentText: 'text-valUltra',
+                        gradient: 'from-[#00e5ff]/20 via-[#182430] to-[#0f1923]'
+                    };
+                case 'Exclusive':
+                    return {
+                        badge: 'bg-valExclusive/15 text-valExclusive border-valExclusive/40',
+                        dot: 'bg-valExclusive',
+                        accentText: 'text-valExclusive',
+                        gradient: 'from-[#f5a623]/20 via-[#182430] to-[#0f1923]'
+                    };
+                case 'PremiumMelee':
+                    return {
+                        badge: 'bg-valPremium/15 text-valPremium border-valPremium/40',
+                        dot: 'bg-valPremium',
+                        accentText: 'text-valPremium',
+                        gradient: 'from-[#d1548d]/20 via-[#182430] to-[#0f1923]'
+                    };
+                case 'Limited':
+                default:
+                    return {
+                        badge: 'bg-valLimited/15 text-valLimited border-valLimited/40',
+                        dot: 'bg-valLimited',
+                        accentText: 'text-valLimited',
+                        gradient: 'from-[#f5c542]/20 via-[#182430] to-[#0f1923]'
+                    };
+            }
+        }
+
+        // رسم البطاقات في الشبكة
+        function renderCards() {
+            const q = searchQuery.trim().toLowerCase();
+
+            const filtered = BUNDLES_CATALOG.filter(bundle => {
+                if (currentTierFilter === 'Ultra' && bundle.category !== 'Ultra') return false;
+                if (currentTierFilter === 'Exclusive' && bundle.category !== 'Exclusive') return false;
+                if (currentTierFilter === 'PremiumMelee' && bundle.category !== 'PremiumMelee') return false;
+                if (currentTierFilter === 'Limited' && bundle.category !== 'Limited') return false;
+                if (currentTierFilter === 'new2025' && !bundle.isNew) return false;
+                if (currentTierFilter === 'wishlist' && !wishlist.includes(bundle.id)) return false;
+
+                if (currentWeaponFilter !== 'all') {
+                    if (currentWeaponFilter === 'Melee') {
+                        // كل العناصر تحتوي على Melee
+                    } else {
+                        const hasWeapon = bundle.weaponsList.some(w => w.toLowerCase().includes(currentWeaponFilter.toLowerCase()));
+                        if (!hasWeapon) return false;
+                    }
+                }
+
+                if (q) {
+                    const matchName = bundle.name.toLowerCase().includes(q);
+                    const matchTier = bundle.category.toLowerCase().includes(q) || bundle.tierLabel.toLowerCase().includes(q);
+                    const matchParent = (bundle.parentBundleName || '').toLowerCase().includes(q);
+                    const matchWeapon = bundle.weaponsList.some(w => w.toLowerCase().includes(q));
+                    const matchNew = bundle.isNew && (q.includes('جديد') || q.includes('2025') || q.includes('2026'));
+                    return matchName || matchTier || matchParent || matchWeapon || matchNew;
+                }
+
+                return true;
+            });
+
+            displayedCountEl.textContent = filtered.length;
+            wishlistCountEl.textContent = wishlist.length;
+
+            if (filtered.length === 0) {
+                bundlesGrid.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+            emptyState.classList.add('hidden');
+
+            bundlesGrid.innerHTML = filtered.map(bundle => {
+                const isWishlisted = wishlist.includes(bundle.id);
+                const styles = getCategoryStyles(bundle.category);
+                const enriched = enrichedBundlesMap[bundle.id] || { bannerUrl: null, skins: [], isKnifeHeroBanner: false };
+
+                // بناء شريط الصور المصغرة للأسلحة داخل البطاقة
+                let weaponsStripHtml = '';
+                if (!apiLoaded) {
+                    weaponsStripHtml = `
+                        <div class="grid grid-cols-5 gap-1.5">
+                            ${[1,2,3,4,5].map(() => `<div class="h-11 rounded-lg skeleton-shimmer"></div>`).join('')}
+                        </div>
+                    `;
+                } else if (enriched.skins.length > 0) {
+                    const previewSkins = enriched.skins.slice(0, 5);
+                    weaponsStripHtml = `
+                        <div class="grid grid-cols-${Math.min(Math.max(previewSkins.length, 3), 5)} gap-1.5">
+                            ${previewSkins.map(skin => {
+                                const imgUrl = skin.chromas?.[0]?.fullRender || skin.displayIcon || '';
+                                return `
+                                    <div class="h-12 rounded-lg bg-[#0f1923] border border-valBorder/80 p-1.5 flex items-center justify-center relative group/item overflow-hidden" title="${skin.displayName}">
+                                        ${imgUrl ? `<img src="${imgUrl}" alt="${skin.displayName}" loading="lazy" class="max-h-full max-w-full object-contain group-hover/item:scale-110 transition-transform">` : ''}
+                                    </div>
+                                `;
+                            }).join('')}
+                        </div>
+                    `;
+                } else {
+                    weaponsStripHtml = `
+                        <div class="flex flex-wrap gap-1.5">
+                            ${bundle.weaponsList.slice(0, 5).map(w => `<span dir="ltr" class="px-2 py-1 rounded-md bg-[#0f1923] text-[11px] font-semibold text-gray-300 border border-valBorder">${w}</span>`).join('')}
+                        </div>
+                    `;
+                }
+
+                // صورة البانر الرئيسية للبطاقة
+                let bannerHtml = '';
+                if (!apiLoaded) {
+                    bannerHtml = `<div class="w-full h-44 skeleton-shimmer"></div>`;
+                } else if (enriched.bannerUrl) {
+                    const imgFitClass = enriched.isKnifeHeroBanner
+                        ? 'w-full h-44 object-contain p-6 weapon-render-bg group-hover:scale-105 transition-transform duration-500'
+                        : 'w-full h-44 object-cover group-hover:scale-105 transition-transform duration-500';
+                    bannerHtml = `
+                        <img
+                            src="${enriched.bannerUrl}"
+                            alt="${bundle.name}"
+                            loading="lazy"
+                            onerror="this.onerror=null; this.parentElement.innerHTML='<div class=\\'w-full h-44 bg-gradient-to-br ${styles.gradient} flex flex-col items-center justify-center p-4 text-center\\'><span dir=\\'ltr\\' class=\\'font-valorant text-3xl font-bold text-white tracking-wider\\'>${bundle.name.replace(/'/g, "\\'")}</span><span class=\\'text-[11px] text-gray-400 mt-1\\'>VALORANT OFFICIAL COLLECTION</span></div>';"
+                            class="${imgFitClass}"
+                        >
+                    `;
+                } else {
+                    bannerHtml = `
+                        <div class="w-full h-44 bg-gradient-to-br ${styles.gradient} flex flex-col items-center justify-center p-4 text-center relative">
+                            <span dir="ltr" class="font-valorant text-3xl font-bold text-white tracking-wider drop-shadow">${bundle.name}</span>
+                            <span class="text-[11px] text-gray-400 mt-1 tracking-widest uppercase">VALORANT COLLECTION</span>
+                        </div>
+                    `;
+                }
+
+                // شارة "جديد 2025-2026" إن وجدت
+                const newBadgeHtml = bundle.isNew ? `
+                    <span class="px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 text-[10px] font-extrabold backdrop-blur-md">
+                        ✨ ${bundle.releaseBadge || 'جديد 2025–2026'}
+                    </span>
+                ` : '';
+
+                // تنبيه السكاكين المستبعدة من حزم Premium
+                const specialNoteHtml = bundle.specialNote ? `
+                    <div class="p-2.5 rounded-xl bg-[#101822] border border-valBorder/90 text-[11px] text-gray-300 leading-relaxed">
+                        <span class="text-valPremium font-bold">ملاحظة: </span>${bundle.specialNote}
+                    </div>
+                ` : '';
+
+                return `
+                    <article
+                        onclick="openBundleInspector('${bundle.id}')"
+                        class="group bg-valCard hover:bg-valCardHover border border-valBorder hover:border-valRed/70 rounded-2xl overflow-hidden flex flex-col justify-between transition-all duration-300 shadow-lg hover:shadow-valRed/10 cursor-pointer"
+                    >
+                        <div>
+                            <!-- صورة الحزمة الرسمية -->
+                            <div class="relative overflow-hidden bg-[#0b131b] border-b border-valBorder">
+                                ${bannerHtml}
+                                <div class="absolute inset-0 bg-gradient-to-t from-valCard via-transparent to-black/45 pointer-events-none"></div>
+
+                                <!-- شارة الفئة + شارة الجديد -->
+                                <div class="absolute top-3 right-3 left-12 flex items-center gap-1.5 flex-wrap">
+                                    <span class="px-2.5 py-1 rounded-lg border text-[11px] font-extrabold backdrop-blur-md ${styles.badge} flex items-center gap-1.5">
+                                        <span class="w-2 h-2 rotate-45 ${styles.dot} inline-block"></span>
+                                        <span>${bundle.tierLabel}</span>
+                                    </span>
+                                    ${newBadgeHtml}
+                                </div>
+
+                                <!-- زر المفضلة السريع -->
+                                <button
+                                    onclick="toggleWishlist(event, '${bundle.id}', '${bundle.name.replace(/'/g, "\\'")}')"
+                                    class="absolute top-3 left-3 w-8 h-8 rounded-lg backdrop-blur-md border flex items-center justify-center transition-all ${
+                                        isWishlisted
+                                            ? 'bg-valRed text-white border-valRed'
+                                            : 'bg-black/55 text-gray-200 border-white/15 hover:bg-valRed hover:border-valRed'
+                                    }"
+                                    title="${isWishlisted ? 'إزالة من المفضلة' : 'أضف للمفضلة'}"
+                                >
+                                    <svg class="w-4 h-4 ${isWishlisted ? 'fill-current' : 'fill-none'}" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                    </svg>
+                                </button>
+
+                                <!-- اسم الحزمة فوق أسفل الصورة -->
+                                <div class="absolute bottom-2.5 right-3.5 left-3.5 flex items-end justify-between gap-2">
+                                    <div>
+                                        ${bundle.parentBundleName ? `<span dir="ltr" class="block text-[10px] font-bold text-valPremium uppercase tracking-wider">${bundle.parentBundleName}</span>` : ''}
+                                        <h2 dir="ltr" class="font-valorant text-2xl font-bold text-white tracking-wide drop-shadow-md group-hover:text-valRed transition-colors leading-tight">
+                                            ${bundle.name}
+                                        </h2>
+                                    </div>
+                                    <span class="text-[11px] font-extrabold px-2.5 py-0.5 rounded-md bg-black/75 text-white border border-white/15 shrink-0">
+                                        ${bundle.bundlePrice}
+                                    </span>
+                                </div>
+                            </div>
+
+                            <!-- تفاصيل الأسعار وصور الأسلحة المصغرة -->
+                            <div class="p-4 space-y-3">
+                                <!-- شريط الأسعار الفردية -->
+                                <div class="grid grid-cols-2 gap-2 text-xs">
+                                    <div class="px-2.5 py-1.5 rounded-xl bg-[#111a24] border border-valBorder/80 flex items-center justify-between gap-1">
+                                        <span class="text-gray-400 shrink-0">السلاح:</span>
+                                        <span class="font-extrabold text-amber-400 truncate text-left">${bundle.weaponPrice}</span>
+                                    </div>
+                                    <div class="px-2.5 py-1.5 rounded-xl bg-[#111a24] border border-valBorder/80 flex items-center justify-between gap-1">
+                                        <span class="text-gray-400 shrink-0">السكين:</span>
+                                        <span class="font-extrabold ${styles.accentText} truncate text-left">${bundle.meleePrice}</span>
+                                    </div>
+                                </div>
+
+                                ${specialNoteHtml}
+
+                                <!-- صور الأسلحة المصغرة -->
+                                <div>
+                                    <div class="flex items-center justify-between text-[11px] text-gray-400 mb-1.5">
+                                        <span>المحتويات (${enriched.skins.length || bundle.weaponsList.length}):</span>
+                                        <span class="text-valRed font-bold group-hover:underline">الألوان والفيديو ←</span>
+                                    </div>
+                                    ${weaponsStripHtml}
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- أزرار التحكم السفلية -->
+                        <div class="px-4 pb-4 pt-1 flex items-center gap-2">
+                            <button
+                                onclick="event.stopPropagation(); openBundleInspector('${bundle.id}')"
+                                class="flex-1 py-2.5 px-3 rounded-xl bg-valRed hover:bg-valRedDark text-white text-xs font-extrabold transition-colors flex items-center justify-center gap-1.5 shadow-md shadow-valRed/15"
+                            >
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                </svg>
+                                <span>استعراض الأسلحة والألوان والفيديو</span>
+                            </button>
+
+                            <button
+                                onclick="event.stopPropagation(); copyTextToClipboard('${bundle.name.replace(/'/g, "\\'")} VALORANT showcase')"
+                                class="p-2.5 rounded-xl bg-[#243444] hover:bg-[#31465c] text-gray-200 transition-colors"
+                                title="نسخ اسم الاستعراض"
+                            >
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        // ==========================================
+        // منطق نافذة الاستعراض التفاعلية (Inspector Modal)
+        // ==========================================
+        const inspectorModal = document.getElementById('inspectorModal');
+        const closeModalBtn = document.getElementById('closeModalBtn');
+        const modalTierBadge = document.getElementById('modalTierBadge');
+        const modalBundleTitle = document.getElementById('modalBundleTitle');
+        const modalBundlePrice = document.getElementById('modalBundlePrice');
+        const modalWeaponPrice = document.getElementById('modalWeaponPrice');
+        const modalWeaponsList = document.getElementById('modalWeaponsList');
+        const selectedWeaponName = document.getElementById('selectedWeaponName');
+        const modalWeaponRender = document.getElementById('modalWeaponRender');
+        const modalWeaponVideo = document.getElementById('modalWeaponVideo');
+        const noVideoFallback = document.getElementById('noVideoFallback');
+        const modalChromasContainer = document.getElementById('modalChromasContainer');
+        const selectedChromaLabel = document.getElementById('selectedChromaLabel');
+        const modalBannerImg = document.getElementById('modalBannerImg');
+        const modalSpecialNote = document.getElementById('modalSpecialNote');
+        const detailBundlePrice = document.getElementById('detailBundlePrice');
+        const detailGunPrice = document.getElementById('detailGunPrice');
+        const detailMeleePrice = document.getElementById('detailMeleePrice');
+        const viewImageTab = document.getElementById('viewImageTab');
+        const viewVideoTab = document.getElementById('viewVideoTab');
+        const imageViewerContainer = document.getElementById('imageViewerContainer');
+        const videoViewerContainer = document.getElementById('videoViewerContainer');
+        const modalYoutubeSearchBtn = document.getElementById('modalYoutubeSearchBtn');
+        const modalYoutubeExternalBtn = document.getElementById('modalYoutubeExternalBtn');
+        const modalYoutubeDirectLink = document.getElementById('modalYoutubeDirectLink');
+        const modalCopyYoutubeBtn = document.getElementById('modalCopyYoutubeBtn');
+
+        let activeBundle = null;
+        let activeSkinIndex = 0;
+        let activeChromaIndex = 0;
+        let currentMediaMode = 'image';
+
+        function switchMediaTab(mode) {
+            currentMediaMode = mode;
+            if (mode === 'image') {
+                viewImageTab.className = 'px-3 py-1 rounded-lg text-xs font-bold bg-valRed text-white transition-all';
+                viewVideoTab.className = 'px-3 py-1 rounded-lg text-xs font-bold text-gray-300 hover:text-white transition-all flex items-center gap-1';
+                imageViewerContainer.classList.remove('hidden');
+                imageViewerContainer.classList.add('flex');
+                videoViewerContainer.classList.add('hidden');
+                videoViewerContainer.classList.remove('flex');
+                modalWeaponVideo.pause();
+            } else {
+                viewVideoTab.className = 'px-3 py-1 rounded-lg text-xs font-bold bg-valRed text-white transition-all flex items-center gap-1';
+                viewImageTab.className = 'px-3 py-1 rounded-lg text-xs font-bold text-gray-300 hover:text-white transition-all';
+                imageViewerContainer.classList.add('hidden');
+                imageViewerContainer.classList.remove('flex');
+                videoViewerContainer.classList.remove('hidden');
+                videoViewerContainer.classList.add('flex');
+                updateMediaDisplay();
+            }
+        }
+
+        viewImageTab.addEventListener('click', () => switchMediaTab('image'));
+        viewVideoTab.addEventListener('click', () => switchMediaTab('video'));
+
+        function openBundleInspector(bundleId) {
+            const bundle = BUNDLES_CATALOG.find(b => b.id === bundleId);
+            if (!bundle) return;
+
+            activeBundle = bundle;
+            activeSkinIndex = 0;
+            activeChromaIndex = 0;
+
+            const styles = getCategoryStyles(bundle.category);
+            const enriched = enrichedBundlesMap[bundle.id] || { bannerUrl: '', skins: [] };
+
+            modalTierBadge.textContent = bundle.tierLabel;
+            modalTierBadge.className = `px-3 py-1 rounded-lg text-xs font-extrabold border ${styles.badge}`;
+
+            modalBundleTitle.textContent = bundle.name;
+            modalBundlePrice.textContent = bundle.bundlePrice;
+            detailBundlePrice.textContent = bundle.bundlePrice;
+            detailGunPrice.textContent = bundle.weaponPrice;
+            detailMeleePrice.textContent = bundle.meleePrice;
+
+            if (bundle.specialNote) {
+                modalSpecialNote.textContent = bundle.specialNote;
+                modalSpecialNote.classList.remove('hidden');
+            } else {
+                modalSpecialNote.classList.add('hidden');
+            }
+
+            modalBannerImg.src = enriched.bannerUrl || `https://placehold.co/800x400/182430/ff4655?text=${encodeURIComponent(bundle.name)}`;
+
+            const ytQuery = encodeURIComponent(`${bundle.name} VALORANT showcase`);
+            const ytUrl = `https://www.youtube.com/results?search_query=${ytQuery}`;
+            modalYoutubeExternalBtn.href = ytUrl;
+            modalYoutubeDirectLink.href = ytUrl;
+
+            const copyHandler = () => copyTextToClipboard(`${bundle.name} VALORANT showcase`);
+            modalYoutubeSearchBtn.onclick = copyHandler;
+            modalCopyYoutubeBtn.onclick = copyHandler;
+
+            renderModalWeapons();
+            switchMediaTab('image');
+
+            inspectorModal.classList.remove('hidden');
+            inspectorModal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeBundleInspector() {
+            inspectorModal.classList.add('hidden');
+            inspectorModal.classList.remove('flex');
+            modalWeaponVideo.pause();
+            document.body.style.overflow = '';
+        }
+
+        closeModalBtn.addEventListener('click', closeBundleInspector);
+        inspectorModal.addEventListener('click', (e) => {
+            if (e.target === inspectorModal) closeBundleInspector();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !inspectorModal.classList.contains('hidden')) {
+                closeBundleInspector();
+            }
+        });
+
+        function renderModalWeapons() {
+            const enriched = enrichedBundlesMap[activeBundle.id] || { skins: [] };
+            const skins = enriched.skins;
+
+            if (skins.length === 0) {
+                modalWeaponsList.innerHTML = activeBundle.weaponsList.map(w => `
+                    <div class="p-3 rounded-xl bg-valCard border border-valBorder text-center text-xs font-bold text-gray-200" dir="ltr">${w}</div>
+                `).join('');
+                selectedWeaponName.textContent = activeBundle.name;
+                modalWeaponRender.src = enriched.bannerUrl || `https://placehold.co/800x400/182430/ff4655?text=${encodeURIComponent(activeBundle.name)}`;
+                modalChromasContainer.innerHTML = '<span class="text-xs text-gray-500">لا تتوفر بيانات إضافية في الـ API بعد</span>';
+                selectedChromaLabel.textContent = 'Default';
+                if (currentMediaMode === 'video') {
+                    modalWeaponVideo.pause();
+                    modalWeaponVideo.classList.add('hidden');
+                    noVideoFallback.classList.remove('hidden');
+                }
+                return;
+            }
+
+            modalWeaponsList.innerHTML = skins.map((skin, idx) => {
+                const isSelected = idx === activeSkinIndex;
+                const thumb = skin.chromas?.[0]?.fullRender || skin.displayIcon || '';
+                return `
+                    <button
+                        onclick="selectModalWeapon(${idx})"
+                        class="p-2.5 rounded-xl border text-center transition-all flex flex-col items-center justify-between gap-1.5 ${
+                            isSelected
+                                ? 'bg-valRed/20 border-valRed text-white shadow-md shadow-valRed/15'
+                                : 'bg-valCard border-valBorder text-gray-300 hover:border-gray-500'
+                        }"
+                    >
+                        <div class="h-12 w-full flex items-center justify-center">
+                            ${thumb ? `<img src="${thumb}" alt="${skin.displayName}" class="max-h-full max-w-full object-contain">` : ''}
+                        </div>
+                        <span dir="ltr" class="text-[11px] font-bold line-clamp-1 w-full">${skin.displayName}</span>
+                    </button>
+                `;
+            }).join('');
+
+            selectModalWeapon(activeSkinIndex);
+        }
+
+        function selectModalWeapon(idx) {
+            const enriched = enrichedBundlesMap[activeBundle.id] || { skins: [] };
+            const skin = enriched.skins[idx];
+            if (!skin) return;
+
+            activeSkinIndex = idx;
+            activeChromaIndex = 0;
+
+            Array.from(modalWeaponsList.children).forEach((btn, i) => {
+                if (i === idx) {
+                    btn.className = 'p-2.5 rounded-xl border text-center transition-all flex flex-col items-center justify-between gap-1.5 bg-valRed/20 border-valRed text-white shadow-md shadow-valRed/15';
+                } else {
+                    btn.className = 'p-2.5 rounded-xl border text-center transition-all flex flex-col items-center justify-between gap-1.5 bg-valCard border-valBorder text-gray-300 hover:border-gray-500';
+                }
+            });
+
+            selectedWeaponName.textContent = skin.displayName;
+
+            const lowerName = skin.displayName.toLowerCase();
+            const isMelee = !['vandal', 'phantom', 'operator', 'outlaw', 'sheriff', 'spectre', 'guardian', 'bulldog', 'marshal', 'ghost', 'classic', 'frenzy', 'stinger', 'bucky', 'judge', 'ares', 'odin', 'shorty', 'bandit'].some(w => lowerName.includes(w));
+            modalWeaponPrice.textContent = isMelee ? `السعر: ${activeBundle.meleePrice}` : `السعر: ${activeBundle.weaponPrice}`;
+
+            renderModalChromas(skin);
+            updateMediaDisplay();
+        }
+
+        function renderModalChromas(skin) {
+            const chromas = skin.chromas || [];
+            if (chromas.length === 0) {
+                modalChromasContainer.innerHTML = '';
+                selectedChromaLabel.textContent = 'اللون الأساسي';
+                return;
+            }
+
+            modalChromasContainer.innerHTML = chromas.map((chroma, cIdx) => {
+                const isSelected = cIdx === activeChromaIndex;
+                const swatchUrl = chroma.swatch;
+                return `
+                    <button
+                        onclick="selectModalChroma(${cIdx})"
+                        class="w-8 h-8 rounded-full border-2 p-0.5 transition-transform ${
+                            isSelected ? 'border-valRed scale-115 shadow-md shadow-valRed/40' : 'border-gray-600 hover:border-gray-300'
+                        }"
+                        title="${chroma.displayName}"
+                    >
+                        ${swatchUrl
+                            ? `<img src="${swatchUrl}" alt="Chroma" class="w-full h-full rounded-full object-cover">`
+                            : `<span class="w-full h-full rounded-full bg-gray-400 block"></span>`
+                        }
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function selectModalChroma(cIdx) {
+            activeChromaIndex = cIdx;
+            const enriched = enrichedBundlesMap[activeBundle.id] || { skins: [] };
+            const skin = enriched.skins[activeSkinIndex];
+            if (!skin) return;
+
+            renderModalChromas(skin);
+            updateMediaDisplay();
+        }
+
+        function updateMediaDisplay() {
+            const enriched = enrichedBundlesMap[activeBundle.id] || { skins: [] };
+            const skin = enriched.skins[activeSkinIndex];
+            if (!skin) return;
+
+            const chroma = skin.chromas?.[activeChromaIndex] || skin.chromas?.[0];
+            const renderUrl = chroma?.fullRender || skin.displayIcon || '';
+            modalWeaponRender.src = renderUrl;
+
+            const rawChromaName = chroma?.displayName || '';
+            const cleanChromaName = rawChromaName.includes('\n') ? rawChromaName.split('\n')[1] : rawChromaName;
+            selectedChromaLabel.textContent = cleanChromaName || 'Default';
+
+            let videoUrl = chroma?.streamedVideo || null;
+            if (!videoUrl && skin.levels && skin.levels.length > 0) {
+                for (let i = skin.levels.length - 1; i >= 0; i--) {
+                    if (skin.levels[i].streamedVideo) {
+                        videoUrl = skin.levels[i].streamedVideo;
+                        break;
+                    }
+                }
+            }
+
+            if (currentMediaMode === 'video') {
+                if (videoUrl) {
+                    noVideoFallback.classList.add('hidden');
+                    modalWeaponVideo.classList.remove('hidden');
+                    if (modalWeaponVideo.src !== videoUrl) {
+                        modalWeaponVideo.src = videoUrl;
+                    }
+                    modalWeaponVideo.play().catch(() => {});
+                } else {
+                    modalWeaponVideo.pause();
+                    modalWeaponVideo.classList.add('hidden');
+                    noVideoFallback.classList.remove('hidden');
+                }
+            }
+        }
+
+        // ==========================================
+        // أحداث الفلترة والبحث
+        // ==========================================
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    const isNewBtn = b.dataset.filter === 'new2025';
+                    b.className = `filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all bg-valCard ${isNewBtn ? 'text-emerald-300 border-emerald-500/30' : 'text-gray-300 border-valBorder'} hover:bg-valCardHover border flex items-center gap-1.5`;
+                });
+                btn.className = 'filter-btn active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all bg-valRed text-white shadow-md shadow-valRed/25 flex items-center gap-1.5';
+                currentTierFilter = btn.dataset.filter;
+                renderCards();
+            });
+        });
+
+        document.querySelectorAll('.weapon-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.weapon-btn').forEach(b => {
+                    b.className = 'weapon-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-valCard text-gray-400 hover:text-white border border-valBorder shrink-0';
+                });
+                btn.className = 'weapon-btn active px-3 py-1.5 rounded-lg text-xs font-bold bg-[#283848] text-white border border-gray-500/50 shrink-0';
+                currentWeaponFilter = btn.dataset.weapon;
+                renderCards();
+            });
+        });
+
+        searchInput.addEventListener('input', (e) => {
+            searchQuery = e.target.value;
+            clearSearchBtn.classList.toggle('hidden', searchQuery.length === 0);
+            renderCards();
+        });
+
+        clearSearchBtn.addEventListener('click', () => {
+            searchQuery = '';
+            searchInput.value = '';
+            clearSearchBtn.classList.add('hidden');
+            renderCards();
+        });
+
+        document.getElementById('resetFiltersBtn').addEventListener('click', () => {
+            searchQuery = '';
+            searchInput.value = '';
+            clearSearchBtn.classList.add('hidden');
+            document.querySelector('.filter-btn[data-filter="all"]').click();
+            document.querySelector('.weapon-btn[data-weapon="all"]').click();
+        });
+
+        // تشغيل الصفحة وجلب الصور الحية
+        window.addEventListener('DOMContentLoaded', () => {
+            renderCards();
+            fetchValorantAssets();
+        });
+    </script>
+</body>
+</html>
